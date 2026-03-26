@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Poker Duel</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🃏 Poker Duel</h1>
+
+      <div class="igraci">
+        <div class="igrac-kolona">
+          <h2>Igrač 1</h2>
+
+          <div class="ruka-kontejner" id="ruka1"></div>
+          <div class="akcija-dugmici" id="akcije1">
+            <button id="btnCall1" class="btn-call">Call</button>
+            <button id="btnCheck1" class="btn-check">Check</button>
+            <button id="btnFold1" class="btn-fold">Fold</button>
+          </div>
+        </div>
+
+        <div class="igrac-kolona">
+          <h2>Igrač 2</h2>
+
+          <div class="ruka-kontejner" id="ruka2"></div>
+          <div class="akcija-dugmici" id="akcije2">
+            <button id="btnCall2" class="btn-call">Call</button>
+            <button id="btnCheck2" class="btn-check">Check</button>
+            <button id="btnFold2" class="btn-fold">Fold</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dugmici">
+        <button id="btnPrikazi">Prikaži karte i pobednika</button>
+        <button id="btnReset">Resetuj</button>
+      </div>
+
+      <div class="rezultat" id="rezultat">
+        <p>Igrač 1: /</p>
+        <p>Igrač 2: /</p>
+        <p class="pobednik">Pobednik: /</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

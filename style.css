@@ -1,0 +1,190 @@
+/* Osnovni stilovi za celu stranicu */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+  background-color: #34495e;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 2.5rem;
+  color: #f1c40f;
+}
+
+.igraci {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.igrac-kolona {
+  flex: 1;
+  background-color: #2c3e50;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #1abc9c;
+}
+
+.igrac-kolona h2 {
+  margin-top: 0;
+  color: #ecf0f1;
+}
+
+/* Stilovi za akcijske dugmiće (Call, Check, Fold) */
+.akcija-dugmici {
+  display: flex;
+  gap: 15px; /* Odvaja dugmiće */
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.akcija-dugmici button {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.1s ease, filter 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.akcija-dugmici button:hover {
+  filter: brightness(1.1);
+}
+
+.akcija-dugmici button:active {
+  transform: scale(0.95);
+}
+
+/* Različite boje za svako dugme */
+.btn-call {
+  background-color: #27ae60; /* Zelena za Call */
+}
+
+.btn-check {
+  background-color: #2980b9; /* Plava za Check */
+}
+
+.btn-fold {
+  background-color: #c0392b; /* Crvena za Fold */
+}
+
+/* Ostali dugmići na dnu */
+.dugmici {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.dugmici button {
+  padding: 12px 24px;
+  font-size: 18px;
+  background-color: #8e44ad;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.dugmici button:hover {
+  background-color: #9b59b6;
+}
+
+.rezultat {
+  margin-top: 30px;
+  background-color: #2c3e50;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  border: 1px solid #7f8c8d;
+}
+
+.pobednik {
+  font-size: 1.5rem;
+  color: #f1c40f;
+  margin-top: 15px;
+}
+
+/* Responsivnost za manje ekrane (mobilne telefone) */
+@media screen and (max-width: 768px) {
+  .igraci {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .igrac-kolona {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+}
+
+/* Stilovi za prikaz karata u ruci */
+.ruka-kontejner {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  min-height: 120px;
+}
+
+.karta {
+  width: 70px;
+  height: 100px;
+  background-color: white;
+  border: 1px solid #bdc3c7;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 8px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background-image: linear-gradient(145deg, #ffffff 0%, #ecf0f1 100%);
+  color: #2c3e50;
+}
+
+.karta-iznad {
+  text-align: left;
+  line-height: 1;
+}
+
+.karta-sredina {
+  text-align: center;
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.karta-ispod {
+  text-align: left;
+  transform: rotate(180deg);
+  line-height: 1;
+}
+
+.crvena-karta {
+  color: #e74c3c;
+}
+
+.crna-karta {
+  color: #2c3e50;
+}
